@@ -342,7 +342,63 @@
     .whatsapp-float:focus-visible{outline:3px solid white;outline-offset:4px}
     @media(max-width:520px){.whatsapp-float{width:58px;height:58px;right:16px;bottom:16px}.intro-video-frame{padding:6px;border-radius:16px}.studio-intro-video{border-radius:10px}}
 
-  </style>
+  
+/* CINEMATIC PARALLAX HERO — Adspark Studio */
+.hero-cinematic{min-height:680px;padding:clamp(70px,8vw,108px) 24px 46px;text-align:left;isolation:isolate;background:radial-gradient(ellipse at 76% 42%,rgba(178,255,0,.10),transparent 38%),#080908;overflow:hidden}
+.hero-cinematic::before{top:-120px;left:72%;width:760px;height:650px;background:radial-gradient(ellipse,rgba(190,255,0,.16),transparent 68%)}
+.hero-layout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:24px;min-height:475px}
+.hero-copy{position:relative;z-index:5;max-width:590px}
+.hero-copy .hero-badge{margin-bottom:24px}
+.hero-copy h1{font-size:clamp(2.8rem,5.5vw,5.35rem);letter-spacing:-.055em;line-height:1.02;margin-bottom:22px}
+.hero-copy h1 .hl{ text-shadow:0 0 32px rgba(212,252,46,.22)}
+.hero-copy>p{margin:0 0 30px;max-width:510px;font-size:clamp(1rem,1.35vw,1.16rem);line-height:1.7}
+.hero-copy .hero-btns{justify-content:flex-start}
+.hero-trust{display:flex;align-items:center;gap:12px;margin-top:34px;color:#aaa;font-size:.82rem;line-height:1.5}
+.hero-trust strong{color:#fff;font-size:.9rem}
+.trust-dot{width:11px;height:11px;flex:none;border-radius:50%;background:var(--brand);box-shadow:0 0 18px var(--brand)}
+.hero-visual{height:475px;position:relative;perspective:1100px;transform-style:preserve-3d;isolation:isolate}
+.hero-aura{position:absolute;width:75%;height:72%;left:15%;top:12%;border-radius:50%;background:radial-gradient(ellipse,rgba(194,255,0,.27),rgba(112,160,0,.07) 45%,transparent 72%);filter:blur(24px);animation:auraPulse 7s ease-in-out infinite alternate}
+.hero-grid{position:absolute;inset:12% 0 0;background-image:linear-gradient(rgba(212,252,46,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(212,252,46,.07) 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse at center,#000 10%,transparent 72%);transform:perspective(550px) rotateX(58deg) scale(1.35);transform-origin:center bottom;opacity:.55}
+.laptop-3d{position:absolute;z-index:2;left:7%;top:17%;width:77%;height:64%;transform:rotateY(-17deg) rotateX(5deg) rotateZ(-3deg);transform-style:preserve-3d;filter:drop-shadow(0 35px 30px rgba(0,0,0,.7));animation:laptopFloat 7s ease-in-out infinite}
+.laptop-screen{height:90%;padding:13px 15px;border:2px solid #68704a;border-bottom:5px solid #30352a;border-radius:15px 15px 7px 7px;background:linear-gradient(145deg,#1b2015,#050605 70%);box-shadow:inset 0 0 35px rgba(212,252,46,.12),0 0 35px rgba(212,252,46,.12);overflow:hidden;position:relative}
+.screen-top{display:flex;align-items:center;gap:7px;color:#fff;font-size:clamp(.55rem,1vw,.8rem);font-weight:800}
+.screen-top b,.phone-brand b{color:var(--brand)}
+.screen-top i{margin-left:auto;color:#8e9b68;font-size:.5rem;font-style:normal}
+.screen-brand-dot{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--brand);color:#101400}
+.screen-content{position:absolute;left:12%;top:25%;display:flex;flex-direction:column;align-items:flex-start}
+.screen-content small{font-size:clamp(.42rem,.7vw,.62rem);letter-spacing:.18em;color:#b6c47d}
+.screen-content strong{font-size:clamp(1.2rem,3vw,2.6rem);line-height:1.04;color:#fff;letter-spacing:-.05em;margin:9px 0}
+.screen-content em{font-style:normal;color:var(--brand)}
+.screen-line{width:105px;height:2px;background:linear-gradient(90deg,var(--brand),transparent);margin:8px 0}
+.screen-cta{font-size:clamp(.45rem,.7vw,.65rem);color:#d9ff7b;border:1px solid rgba(212,252,46,.45);padding:5px 9px;border-radius:4px}
+.screen-chart{position:absolute;right:9%;bottom:12%;height:35%;width:32%;display:flex;align-items:flex-end;gap:7%;transform:skewY(-8deg)}
+.screen-chart span{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(0deg,#6d9d00,var(--brand));box-shadow:0 0 14px rgba(212,252,46,.3)}
+.screen-chart span:nth-child(1){height:24%}.screen-chart span:nth-child(2){height:40%}.screen-chart span:nth-child(3){height:34%}.screen-chart span:nth-child(4){height:62%}.screen-chart span:nth-child(5){height:78%}.screen-chart span:nth-child(6){height:100%}
+.laptop-base{height:10%;width:112%;margin-left:-6%;background:linear-gradient(180deg,#b9bd9d,#555b47 35%,#171a14 80%);clip-path:polygon(5% 0,95% 0,100% 72%,91% 100%,9% 100%,0 72%);border-radius:0 0 12px 12px;box-shadow:0 10px 20px rgba(0,0,0,.7)}
+.phone-3d{position:absolute;z-index:4;right:5%;bottom:8%;width:24%;height:48%;min-width:105px;border:4px solid #666d53;border-radius:25px;background:linear-gradient(145deg,#1b2112,#060706 70%);box-shadow:0 25px 40px rgba(0,0,0,.7),0 0 24px rgba(212,252,46,.18);transform:rotateY(-15deg) rotateZ(8deg);padding:25px 10px 12px;text-align:center;animation:phoneFloat 6s ease-in-out infinite}
+.phone-notch{position:absolute;top:7px;left:35%;width:30%;height:7px;border-radius:8px;background:#050605}
+.phone-brand{font-size:clamp(.48rem,.8vw,.72rem);font-weight:800;color:#fff;white-space:nowrap}
+.phone-orb{width:54px;height:54px;margin:24px auto 13px;border-radius:50%;display:grid;place-items:center;color:#0b1000;font-size:1.8rem;background:radial-gradient(circle at 35% 30%,#efffb0,var(--brand) 55%,#6d9a00);box-shadow:0 0 28px rgba(212,252,46,.35)}
+.phone-bars{height:45px;display:flex;align-items:flex-end;justify-content:center;gap:5px}
+.phone-bars i{width:9px;border-radius:4px 4px 0 0;background:var(--brand);box-shadow:0 0 10px rgba(212,252,46,.3)}
+.phone-bars i:nth-child(1){height:35%}.phone-bars i:nth-child(2){height:65%}.phone-bars i:nth-child(3){height:100%}
+.phone-3d small{display:block;margin-top:12px;font-size:.43rem;letter-spacing:.12em;color:#d9ff7b}
+.float-chip{position:absolute;z-index:5;padding:10px 14px;border:1px solid rgba(212,252,46,.36);border-radius:10px;background:rgba(13,17,7,.78);backdrop-filter:blur(12px);color:#f3f7e8;font-size:clamp(.62rem,.85vw,.78rem);font-weight:700;box-shadow:0 12px 28px rgba(0,0,0,.35),0 0 20px rgba(212,252,46,.08);animation:chipFloat 6s ease-in-out infinite}
+.float-chip span{color:var(--brand);margin-right:6px;font-size:1rem}
+.chip-web{top:8%;left:0;transform:rotate(-8deg)}.chip-ads{top:10%;right:1%;transform:rotate(7deg);animation-delay:-2s}.chip-wa{left:-2%;bottom:19%;transform:rotate(5deg);animation-delay:-3s}.chip-growth{right:-1%;bottom:28%;transform:rotate(-7deg);animation-delay:-1s}
+.hero-orbit{position:absolute;z-index:1;left:18%;top:7%;width:65%;height:76%;border:1px solid rgba(212,252,46,.25);border-radius:50%;transform:rotate(-22deg) rotateX(64deg);box-shadow:0 0 24px rgba(212,252,46,.08)}
+.orbit-two{left:22%;top:14%;width:56%;height:68%;transform:rotate(25deg) rotateX(65deg);border-color:rgba(212,252,46,.12)}
+.hero-cinematic .hero-stats{margin-top:32px;padding:24px 18px;border:1px solid rgba(212,252,46,.2);border-radius:16px;background:linear-gradient(110deg,rgba(212,252,46,.055),rgba(255,255,255,.025));display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.hero-cinematic .stat-num{font-size:clamp(1.65rem,3vw,2.5rem)}
+@keyframes laptopFloat{0%,100%{transform:translateY(0) rotateY(-17deg) rotateX(5deg) rotateZ(-3deg)}50%{transform:translateY(-13px) rotateY(-13deg) rotateX(3deg) rotateZ(-2deg)}}
+@keyframes phoneFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@keyframes chipFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes auraPulse{from{opacity:.55;scale:.92}to{opacity:1;scale:1.08}}
+@media(max-width:900px){.hero-layout{grid-template-columns:1fr;gap:0}.hero-copy{max-width:720px}.hero-copy h1{font-size:clamp(2.8rem,8vw,4.6rem)}.hero-visual{height:410px;max-width:700px;width:100%;margin:0 auto}.hero-cinematic .hero-stats{margin-top:12px}}
+@media(max-width:600px){.hero-cinematic{padding:62px 18px 34px}.hero-layout{min-height:0}.hero-copy h1{font-size:clamp(2.55rem,12vw,3.7rem)}.hero-copy>p{font-size:.98rem}.hero-visual{height:310px;margin-top:12px}.laptop-3d{left:7%;top:22%;width:80%;height:58%}.phone-3d{right:3%;bottom:5%;height:45%;min-width:88px}.float-chip{padding:7px 9px;font-size:.58rem}.chip-web{top:8%;left:0}.chip-ads{top:9%;right:0}.chip-wa{left:0;bottom:13%}.chip-growth{right:0;bottom:22%}.hero-cinematic .hero-stats{grid-template-columns:repeat(2,1fr);padding:18px 10px;gap:20px}.hero-trust{margin-top:25px}}
+@media(prefers-reduced-motion:reduce){.laptop-3d,.phone-3d,.float-chip,.hero-aura{animation:none!important}}
+
+</style>
 </head>
 <body>
 
@@ -371,14 +427,37 @@
 </header>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero hero-cinematic">
   <div class="container">
-    <div class="hero-badge">⚡ GoHighLevel Certified Agency</div>
-    <h1>Grow Your Local Business<br>with <span class="hl">Smarter Digital Systems</span></h1>
-    <p>We build high-converting websites, funnels, and automated CRM systems that bring more leads, more calls, and more paying clients — on autopilot.</p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Get a Free Strategy Call →</a>
-      <a href="#work" class="btn-outline">See Our Work</a>
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <div class="hero-badge">⚡ Digital Growth Agency</div>
+        <h1>Build Your Brand.<br>Dominate Your <span class="hl">Market.</span></h1>
+        <p>We turn ideas into powerful digital experiences that attract customers and grow businesses.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Start Your Project →</a>
+          <a href="#work" class="btn-outline">See Our Work</a>
+        </div>
+        <div class="hero-trust"><span class="trust-dot"></span><span><strong>Digital solutions that work harder</strong><br>Websites · Marketing · Automation</span></div>
+      </div>
+      <div class="hero-visual" aria-label="3D laptop and mobile website preview">
+        <div class="hero-aura"></div>
+        <div class="hero-grid"></div>
+        <div class="float-chip chip-web"><span>✦</span> Web Development</div>
+        <div class="float-chip chip-ads"><span>↗</span> Meta &amp; Google Ads</div>
+        <div class="float-chip chip-wa"><span>◉</span> WhatsApp Automation</div>
+        <div class="float-chip chip-growth"><span>▥</span> Business Growth</div>
+        <div class="laptop-3d">
+          <div class="laptop-screen">
+            <div class="screen-top"><span class="screen-brand-dot">A</span><span>Adspark <b>Studio</b></span><i>● ● ●</i></div>
+            <div class="screen-content"><small>YOUR DIGITAL GROWTH PARTNER</small><strong>Make your<br><em>next move</em><br>count.</strong><div class="screen-line"></div><span class="screen-cta">Explore solutions&nbsp; →</span></div>
+            <div class="screen-chart"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="phone-3d"><div class="phone-notch"></div><div class="phone-brand">Adspark <b>Studio</b></div><div class="phone-orb">↗</div><div class="phone-bars"><i></i><i></i><i></i></div><small>GROW YOUR BUSINESS</small></div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
     </div>
     <div class="hero-stats">
       <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Websites Delivered</div></div>
@@ -903,35 +982,27 @@
     });
   });
 
-  // Optional slow automatic page tour: top to footer, then gently back to top.
-  // Any visitor interaction pauses it; it resumes after a quiet moment.
-  (function gentlePageTour(){
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let pausedUntil = Date.now() + 5000;
-    let direction = 1;
-    let atEndSince = 0;
-    const pauseForVisitor = () => { pausedUntil = Date.now() + 12000; };
-    ['wheel','touchstart','pointerdown','keydown','mousedown'].forEach(type =>
-      window.addEventListener(type, pauseForVisitor, {passive:true})
-    );
-    window.setInterval(() => {
-      if (Date.now() < pausedUntil) return;
-      if (document.visibilityState !== 'visible') return;
-      const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-      if (maxScroll < 2) return;
-      if (direction > 0 && window.scrollY >= maxScroll - 2) {
-        if (!atEndSince) atEndSince = Date.now();
-        if (Date.now() - atEndSince > 3500) { direction = -1; atEndSince = 0; }
-        return;
-      }
-      if (direction < 0 && window.scrollY <= 1) {
-        if (!atEndSince) atEndSince = Date.now();
-        if (Date.now() - atEndSince > 2500) { direction = 1; atEndSince = 0; }
-        return;
-      }
-      atEndSince = 0;
-      window.scrollBy(0, direction);
-    }, 38);
+  // Removed automatic page scrolling; visitors retain control of page navigation.
+
+
+
+  // Subtle pointer depth on the 3D hero, disabled on touch and reduced-motion devices.
+  (function heroParallax(){
+    const visual = document.querySelector('.hero-visual');
+    if (!visual || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(pointer:fine)').matches) return;
+    visual.addEventListener('pointermove', (event) => {
+      const rect = visual.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      visual.style.setProperty('--pointer-x', (x * 10).toFixed(2) + 'px');
+      visual.style.setProperty('--pointer-y', (y * 8).toFixed(2) + 'px');
+      const laptop = visual.querySelector('.laptop-3d');
+      if (laptop) laptop.style.transform = 'translate3d(' + (x * 10) + 'px,' + (y * 8 - 5) + 'px,0) rotateY(' + (-17 + x * 5) + 'deg) rotateX(' + (5 - y * 4) + 'deg) rotateZ(-3deg)';
+    });
+    visual.addEventListener('pointerleave', () => {
+      const laptop = visual.querySelector('.laptop-3d');
+      if (laptop) laptop.style.transform = '';
+    });
   })();
 
 </script>
